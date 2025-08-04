@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emergency Aid Request Form</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="Emergency.css">
+</head>
+
+<body>
+
+  <section id="small-loans-section" class="for-1 bg-dark w-50 text-light text-ce">
+    <h2 class="text-center mt-4" id="welcome">Need Help Urgently?</h2>
+    <p class="text-center mb-4">
+      We understand that emergencies can happen anytime.
+      If you’re going through a tough time, we’re here for you.
+    </p>
+
+    <section class="container py-5" style="max-width: 900px;">
+      <h2 class="text-center mb-4">Emergency Aid Request Form</h2>
+      <p class="text-center mb-4">Please fill in your details so we can support you as soon as possible.</p>
+
+      <form class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6">
+          <label for="firstName" class="form-label">First Name</label>
+          <input type="text" class="form-control" id="firstName" placeholder="Enter your first name" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="lastName" class="form-label">Last Name</label>
+          <input type="text" class="form-control" id="lastName" placeholder="Enter your last name" required>
+        </div>
+
+        <div class="col-md-6">
+          <label for="city" class="form-label">City</label>
+          <input type="text" class="form-control" id="city" placeholder="Your city" required>
+        </div>
+
+        <div class="col-md-3">
+          <label for="state" class="form-label">Region</label>
+          <select class="form-select" id="state" required>
+            <option selected disabled value="">Choose...</option>
+            <option>Dar es Salaam</option>
+            <option>Dodoma</option>
+            <option>Arusha</option>
+            <option>Mwanza</option>
+            <option>Zanzibar</option>
+            <option>Pemba</option>
+            <option>Tannga</option>
+          </select>
+          <div class="invalid-feedback">Please select your region.</div>
+        </div>
+
+        <div class="col-md-3">
+          <label for="zip" class="form-label">Postal Code</label>
+          <input type="text" class="form-control" id="zip" placeholder="e.g. 11101" required>
+          <div class="invalid-feedback">Please provide a valid postal code.</div>
+        </div>
+
+        <div class="col-12">
+          <label for="situation" class="form-label">Briefly describe your emergency</label>
+          <textarea class="form-control" id="situation" rows="3" placeholder="Tell us what's going on..."
+            required></textarea>
+          <div class="invalid-feedback">Please describe your situation.</div>
+        </div>
+
+        <div class="col-12">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" value="" id="agreeCheck" required>
+            <label class="form-check-label" for="agreeCheck">
+              I confirm that the information provided is true.
+            </label>
+            <div class="invalid-feedback">
+              You must agree before submitting.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 text-center">
+          <button class="btn btn-success px-5" type="submit">Submit</button>
+        </div>
+      </form>
+    </section>
+  </section>
+  
+</body>
+
+</html>
